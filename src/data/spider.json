@@ -1,0 +1,2550 @@
+{
+  "updatedAt": "2026-12-26T17:12:32.611Z",
+  "period": "2026 · Q2",
+  "criticalCount": 0,
+  "indicators": [
+    {
+      "id": 1,
+      "name": "Regulasi Inovasi",
+      "weight": 3
+    },
+    {
+      "id": 2,
+      "name": "Jumlah SDM Terlibat (SK)",
+      "weight": 2
+    },
+    {
+      "id": 3,
+      "name": "Dukungan Anggaran (DPA)",
+      "weight": 2
+    },
+    {
+      "id": 4,
+      "name": "Alat Kerja",
+      "weight": 2
+    },
+    {
+      "id": 5,
+      "name": "Pelaksanaan Bimtek",
+      "weight": 1
+    },
+    {
+      "id": 6,
+      "name": "Termuat dalam RKPD",
+      "weight": 2
+    },
+    {
+      "id": 7,
+      "name": "SK / Surat Tugas / SPT",
+      "weight": 1
+    },
+    {
+      "id": 8,
+      "name": "Pelaksana Inovasi (SK Tim)",
+      "weight": 1
+    },
+    {
+      "id": 9,
+      "name": "Jumlah Perangkat Daerah",
+      "weight": 1
+    },
+    {
+      "id": 10,
+      "name": "Sosialisasi Inovasi",
+      "weight": 1
+    },
+    {
+      "id": 11,
+      "name": "Pedoman Teknis (Juknis)",
+      "weight": 1
+    },
+    {
+      "id": 12,
+      "name": "Kemudahan Informasi Layanan",
+      "weight": 1
+    },
+    {
+      "id": 13,
+      "name": "SOP Inovasi",
+      "weight": 2
+    },
+    {
+      "id": 14,
+      "name": "Penyelesaian Pengaduan",
+      "weight": 1
+    },
+    {
+      "id": 15,
+      "name": "Layanan Terintegrasi (Web/App)",
+      "weight": 2
+    },
+    {
+      "id": 16,
+      "name": "Replikasi",
+      "weight": 3
+    },
+    {
+      "id": 17,
+      "name": "Kecepatan Penciptaan Inovasi",
+      "weight": 2
+    },
+    {
+      "id": 18,
+      "name": "Kemanfaatan Inovasi",
+      "weight": 3
+    },
+    {
+      "id": 19,
+      "name": "Kepuasan Pengguna",
+      "weight": 2
+    },
+    {
+      "id": 20,
+      "name": "Video (Dokumentasi)",
+      "weight": 4
+    }
+  ],
+  "innovations": [
+    {
+      "id": 1,
+      "name": "SIMPEG BERKAT",
+      "opd": "Badan Kepegawaian, Pendidikan, dan Pelatihan",
+      "year": 2025
+    },
+    {
+      "id": 2,
+      "name": "SERASA",
+      "opd": "Rumah Sakit ZUS",
+      "year": 2025
+    },
+    {
+      "id": 3,
+      "name": "SPIDER",
+      "opd": "Badan Perencanaan Penelitian dan Pengembangan",
+      "year": 2025
+    },
+    {
+      "id": 4,
+      "name": "Bekerling",
+      "opd": "Dinas Transmigrasi dan Tenaga Kerja",
+      "year": 2025
+    },
+    {
+      "id": 5,
+      "name": "RAZIN GUNA JALine",
+      "opd": "Dinas Perhubungan",
+      "year": 2025
+    },
+    {
+      "id": 6,
+      "name": "AKU SETIA",
+      "opd": "PKM Kwandang",
+      "year": 2025
+    },
+    {
+      "id": 7,
+      "name": "G2-10 PLUS Kolaborasi Usah Sapi)",
+      "opd": "Dinas Peternakan dan Kesehatan Hewan",
+      "year": 2025
+    },
+    {
+      "id": 8,
+      "name": "GAM",
+      "opd": "Dinas Tanaman Pangan, Hortikultura dan Perkebunan",
+      "year": 2025
+    },
+    {
+      "id": 9,
+      "name": "MARTABAN",
+      "opd": "Badan Penanggulangan Bencana Daerah",
+      "year": 2025
+    },
+    {
+      "id": 10,
+      "name": "TOLOPANI AWARD",
+      "opd": "Badan Perencanaan Penelitian dan Pengembangan",
+      "year": 2025
+    },
+    {
+      "id": 11,
+      "name": "SADAR TOMILITO",
+      "opd": "Kecamatan Tomilito",
+      "year": 2025
+    },
+    {
+      "id": 12,
+      "name": "GEMA BAKU PINANG",
+      "opd": "Kecamatan Biau",
+      "year": 2025
+    },
+    {
+      "id": 13,
+      "name": "POJOK KASIH SAYANG",
+      "opd": "PKM Gentuma",
+      "year": 2025
+    },
+    {
+      "id": 14,
+      "name": "PRO - APEL",
+      "opd": "Dinas Lingkungan Hidup",
+      "year": 2025
+    },
+    {
+      "id": 15,
+      "name": "PKS-MG",
+      "opd": "Bagian Kesejahteraan Rakyat",
+      "year": 2025
+    },
+    {
+      "id": 16,
+      "name": "SIMPATIK",
+      "opd": "Kecamatan Gentuma Raya",
+      "year": 2025
+    },
+    {
+      "id": 17,
+      "name": "SI-PINTAR",
+      "opd": "Kecamatan Anggrek",
+      "year": 2025
+    },
+    {
+      "id": 18,
+      "name": "JUMPA BERKAH",
+      "opd": "Kecamatan Sumalata",
+      "year": 2025
+    },
+    {
+      "id": 19,
+      "name": "CEGAH ASNAR",
+      "opd": "Kecamatan Tolinggula",
+      "year": 2025
+    },
+    {
+      "id": 20,
+      "name": "GRATIS",
+      "opd": "PKM Monano",
+      "year": 2025
+    },
+    {
+      "id": 21,
+      "name": "Raja Mas Bro Toff",
+      "opd": "PKM Limbato",
+      "year": 2025
+    },
+    {
+      "id": 22,
+      "name": "SI-RASIPPEDE",
+      "opd": "Dinas Penanaman Modal dan PTSP",
+      "year": 2025
+    },
+    {
+      "id": 23,
+      "name": "SIROKET",
+      "opd": "Dinas Kelautan dan Perikanan",
+      "year": 2025
+    },
+    {
+      "id": 24,
+      "name": "BIRU LANGIT",
+      "opd": "Dinas Sosial",
+      "year": 2025
+    },
+    {
+      "id": 25,
+      "name": "GERAK SI MANIS",
+      "opd": "PKM Biau",
+      "year": 2025
+    },
+    {
+      "id": 26,
+      "name": "PESTA BBM",
+      "opd": "Dinas Pariwisata dan Kebudayaan",
+      "year": 2025
+    },
+    {
+      "id": 27,
+      "name": "Mesin BATAS",
+      "opd": "Kecamatan Monano",
+      "year": 2025
+    },
+    {
+      "id": 28,
+      "name": "SIMANIS",
+      "opd": "Sekretariat DPRD",
+      "year": 2025
+    },
+    {
+      "id": 29,
+      "name": "SIM telpHP",
+      "opd": "Inspektorat Daerah",
+      "year": 2025
+    },
+    {
+      "id": 30,
+      "name": "BERPADU",
+      "opd": "Badan Keuangan",
+      "year": 2025
+    },
+    {
+      "id": 31,
+      "name": "SISDA",
+      "opd": "Badan Kesatuan Bangsa dan Politik",
+      "year": 2025
+    },
+    {
+      "id": 32,
+      "name": "BILANGAN",
+      "opd": "Dinas Pendidikan",
+      "year": 2025
+    },
+    {
+      "id": 33,
+      "name": "Sekolah SKS",
+      "opd": "Dinas Pendidikan",
+      "year": 2025
+    },
+    {
+      "id": 34,
+      "name": "Si-TORA",
+      "opd": "Dinas Kesehatan",
+      "year": 2025
+    },
+    {
+      "id": 35,
+      "name": "SAHABAT",
+      "opd": "Dinas Kesehatan",
+      "year": 2025
+    },
+    {
+      "id": 36,
+      "name": "Puskes SKS",
+      "opd": "Dinas Kesehatan",
+      "year": 2025
+    },
+    {
+      "id": 37,
+      "name": "SIBIJAK",
+      "opd": "Dinas Pekerjaan Umum dan Penataan Ruang",
+      "year": 2025
+    },
+    {
+      "id": 38,
+      "name": "DIPADU Gorontalo Utara",
+      "opd": "Dinas Perumahan Rakyat, Kawasan Permukiman, dan Pertanahan",
+      "year": 2025
+    },
+    {
+      "id": 39,
+      "name": "Si PPamabo",
+      "opd": "Dinas Satpol PP dan Kebakaran",
+      "year": 2025
+    },
+    {
+      "id": 40,
+      "name": "SAKARSTAT",
+      "opd": "Dinas Transmigrasi dan Tenaga Kerja",
+      "year": 2025
+    },
+    {
+      "id": 41,
+      "name": "Gerakan Keluarga Surga Kasih Sayang",
+      "opd": "Dinas Pemberdayaan Perempuan dan Perlindungan Anak",
+      "year": 2025
+    },
+    {
+      "id": 42,
+      "name": "BERITA DUKA",
+      "opd": "Dinas Kependudukan dan Pencatatan Sipil",
+      "year": 2025
+    },
+    {
+      "id": 43,
+      "name": "Optimalisasi Pelayanan Aparat Desa",
+      "opd": "Dinas Pemberdayaan Masyarakat dan Desa",
+      "year": 2025
+    },
+    {
+      "id": 44,
+      "name": "KILAP",
+      "opd": "Dinas Komunikasi dan Informatika",
+      "year": 2025
+    },
+    {
+      "id": 45,
+      "name": "UMKM Bercahaya",
+      "opd": "Dinas Perdagangan, Perindustrian, Koperasi dan UKM",
+      "year": 2025
+    },
+    {
+      "id": 46,
+      "name": "SIPORA",
+      "opd": "Dinas Kepemudaan dan Olahraga",
+      "year": 2025
+    },
+    {
+      "id": 47,
+      "name": "PIJAR",
+      "opd": "Dinas Kearsipan dan Perpustakaan",
+      "year": 2025
+    },
+    {
+      "id": 48,
+      "name": "SISKANAYA",
+      "opd": "Dinas Kelautan dan Perikanan",
+      "year": 2025
+    },
+    {
+      "id": 49,
+      "name": "SI INDRA",
+      "opd": "Bagian Pemerintahan dan Otonomi Daerah",
+      "year": 2025
+    },
+    {
+      "id": 50,
+      "name": "KSKK",
+      "opd": "Bagian Administrasi Pembangunan",
+      "year": 2025
+    },
+    {
+      "id": 51,
+      "name": "AKSI GEMILANG",
+      "opd": "Kecamatan Atinggola",
+      "year": 2025
+    },
+    {
+      "id": 52,
+      "name": "SAPA DESAKU",
+      "opd": "Kecamatan Kwandang",
+      "year": 2025
+    },
+    {
+      "id": 53,
+      "name": "Gerakan Bersih dan Berkah",
+      "opd": "Kecamatan Ponelo Kepulauan",
+      "year": 2025
+    },
+    {
+      "id": 54,
+      "name": "Festival Ponelo",
+      "opd": "Kecamatan Ponelo Kepulauan",
+      "year": 2025
+    },
+    {
+      "id": 55,
+      "name": "SIKAT SUMTIM",
+      "opd": "Kecamatan Sumalata Timur",
+      "year": 2025
+    },
+    {
+      "id": 56,
+      "name": "GEMPOS",
+      "opd": "PKM Atinggola",
+      "year": 2025
+    },
+    {
+      "id": 57,
+      "name": "AKU ASIK UNTUK CETING",
+      "opd": "PKM Dambalo",
+      "year": 2025
+    },
+    {
+      "id": 58,
+      "name": "SABET",
+      "opd": "PKM Ponelo",
+      "year": 2025
+    },
+    {
+      "id": 59,
+      "name": "SAMADIA",
+      "opd": "PKM Molingkapoto",
+      "year": 2025
+    },
+    {
+      "id": 60,
+      "name": "LALA CETAR",
+      "opd": "PKM Anggrek",
+      "year": 2025
+    },
+    {
+      "id": 61,
+      "name": "NUSA BAGAS",
+      "opd": "PKM Ilangata",
+      "year": 2025
+    },
+    {
+      "id": 62,
+      "name": "POSHATI",
+      "opd": "PKM Sumalata",
+      "year": 2025
+    },
+    {
+      "id": 63,
+      "name": "KASIH",
+      "opd": "PKM Buloila",
+      "year": 2025
+    },
+    {
+      "id": 64,
+      "name": "PERHATI",
+      "opd": "PKM Dulukapa",
+      "year": 2025
+    },
+    {
+      "id": 65,
+      "name": "CALCEKESGA",
+      "opd": "PKM Tolinggula",
+      "year": 2025
+    },
+    {
+      "id": 66,
+      "name": "GUDANG SPHP",
+      "opd": "Dinas Ketahanan Pangan",
+      "year": 2025
+    },
+    {
+      "id": 67,
+      "name": "GEMPITA",
+      "opd": "Dinas Pengendalian Penduduk dan Keluarga Berencana",
+      "year": 2025
+    }
+  ],
+  "assessments": [
+    {
+      "innovationId": 1,
+      "indicatorId": 1,
+      "value": 3,
+      "evidence": "https://reefxwptyhoyamajtrhk.supabase.co/storage/v1/object/public/bukti/1/1-1778033182815.pdf",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 5,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 6,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 7,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 8,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 9,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 10,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 11,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 12,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 13,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 14,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 15,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 16,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 17,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 18,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 19,
+      "value": 3,
+      "evidence": "https://reefxwptyhoyamajtrhk.supabase.co/storage/v1/object/public/bukti/1/19-1778033069505.pdf",
+      "note": ""
+    },
+    {
+      "innovationId": 1,
+      "indicatorId": 20,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 3,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 4,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 5,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 6,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 7,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 8,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 9,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 10,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 11,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 12,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 13,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 14,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 15,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 16,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 17,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 18,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 19,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 2,
+      "indicatorId": 20,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 3,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 4,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 5,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 6,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 7,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 8,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 9,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 10,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 11,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 12,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 13,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 14,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 15,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 16,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 17,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 18,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 19,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 3,
+      "indicatorId": 20,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 3,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 6,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 7,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 8,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 9,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 10,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 11,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 12,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 13,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 14,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 15,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 16,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 18,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 19,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 4,
+      "indicatorId": 20,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 3,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 5,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 6,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 7,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 8,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 9,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 10,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 11,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 12,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 13,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 14,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 15,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 16,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 17,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 18,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 19,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 5,
+      "indicatorId": 20,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 6,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 6,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 6,
+      "indicatorId": 3,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 6,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 6,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 6,
+      "indicatorId": 6,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 6,
+      "indicatorId": 7,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 7,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 7,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 7,
+      "indicatorId": 3,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 7,
+      "indicatorId": 4,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 7,
+      "indicatorId": 5,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 7,
+      "indicatorId": 6,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 7,
+      "indicatorId": 7,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 7,
+      "indicatorId": 8,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 7,
+      "indicatorId": 9,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 7,
+      "indicatorId": 10,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 8,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 8,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 8,
+      "indicatorId": 3,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 8,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 8,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 8,
+      "indicatorId": 6,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 8,
+      "indicatorId": 7,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 8,
+      "indicatorId": 8,
+      "value": 1,
+      "evidence": "https://reefxwptyhoyamajtrhk.supabase.co/storage/v1/object/public/bukti/8/8-1778031450115.pdf",
+      "note": ""
+    },
+    {
+      "innovationId": 8,
+      "indicatorId": 9,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 8,
+      "indicatorId": 10,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 9,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 9,
+      "indicatorId": 2,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 9,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 9,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 9,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 9,
+      "indicatorId": 6,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 10,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 10,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 10,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 10,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 10,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 11,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 11,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 11,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 11,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 11,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 12,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 12,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 12,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 12,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 12,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 13,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 13,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 13,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 13,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 13,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "https://reefxwptyhoyamajtrhk.supabase.co/storage/v1/object/public/bukti/13/5-1787814400079.pdf",
+      "note": ""
+    },
+    {
+      "innovationId": 14,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 14,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 14,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 14,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 14,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 15,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 15,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 15,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 15,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 15,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 16,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 16,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 16,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 16,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 16,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 17,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 17,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 17,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 17,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 17,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 18,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 18,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 18,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 18,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 18,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 19,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 19,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 19,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 19,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 19,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 20,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 20,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 20,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 20,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 20,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 21,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 21,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 21,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 21,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 22,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 22,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 22,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 22,
+      "indicatorId": 4,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 23,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 23,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 23,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 23,
+      "indicatorId": 4,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 24,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 24,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 24,
+      "indicatorId": 3,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 24,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 24,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 3,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 5,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 6,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 7,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 8,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 9,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 10,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 11,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 12,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 13,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 14,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 15,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 16,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 17,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 18,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 19,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 25,
+      "indicatorId": 20,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 26,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 26,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 26,
+      "indicatorId": 17,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 27,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 27,
+      "indicatorId": 11,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 28,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 29,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 30,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 31,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 32,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 33,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 34,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 35,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 36,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 37,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 38,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 2,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 3,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 5,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 6,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 7,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 8,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 9,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 10,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 11,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 12,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 13,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 14,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 15,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 16,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 17,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 18,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 19,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 39,
+      "indicatorId": 20,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 40,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 41,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 42,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 43,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 44,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 44,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 44,
+      "indicatorId": 3,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 44,
+      "indicatorId": 4,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 44,
+      "indicatorId": 5,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 45,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 46,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 47,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 48,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 49,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 50,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 51,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 52,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 53,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 54,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 54,
+      "indicatorId": 2,
+      "value": 3,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 54,
+      "indicatorId": 3,
+      "value": 2,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 56,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 57,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 58,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 59,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 60,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 61,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 62,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 63,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 64,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 65,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    },
+    {
+      "innovationId": 66,
+      "indicatorId": 1,
+      "value": 1,
+      "evidence": "",
+      "note": ""
+    }
+  ]
+}

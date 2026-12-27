@@ -1,0 +1,10 @@
+project_id = "spider-gorut"
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+# Untuk pengembangan lokal. Konfigurasikan pendaftaran proyek cloud secara terpisah.
+[auth]
+site_url = "http://localhost:3002"
+enable_signup = false
