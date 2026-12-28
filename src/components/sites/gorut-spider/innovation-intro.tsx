@@ -8,7 +8,8 @@ import styles from "./innovation-intro.module.css";
 const spokes = 16;
 const radii = [10, 15, 20.5, 26.5, 34, 42.5, 52, 63, 76];
 const featuredRadius = radii[4];
-const highlights = [11, 13, 15, 1, 3, 5, 7, 9];
+// Keep the four leading names above and below the logo on narrow screens.
+const highlights = [11, 13, 5, 3, 15, 1, 7, 9];
 
 // The paths and the HTML labels share a percentage grid, even in portrait.
 function point(spoke: number, radius: number) {
@@ -23,6 +24,14 @@ const rays = Array.from({ length: spokes }, (_, i) => i);
 function Web() {
   return (
     <svg aria-hidden="true" className={styles.web} viewBox="0 0 100 100" preserveAspectRatio="none">
+      <defs>
+        <radialGradient id="silk" gradientUnits="userSpaceOnUse" cx="50" cy="50" r="65">
+          <stop stopColor="#fff4b4" />
+          <stop offset=".26" stopColor="#ffd276" />
+          <stop offset=".52" stopColor="#70e6ff" />
+          <stop offset="1" stopColor="#298cce" stopOpacity=".25" />
+        </radialGradient>
+      </defs>
       {rays.map((i) => (
         <path key={i} pathLength="1" d={`M50 50 L${point(i, 76)}`} />
       ))}
@@ -30,19 +39,32 @@ function Web() {
         <path
           key={radius}
           pathLength="1"
-          style={{ animationDelay: `${100 + index * 95}ms` }}
+          style={{ animationDelay: `${80 + index * 75}ms` }}
           d={`M${point(0, radius)} ` + rays.map((i) =>
             `Q${point(i + 0.5, radius * 0.88)} ${point(i + 1, radius)}`
           ).join(" ")}
         />
       ))}
+      <g className={styles.trails}>
+        {rays.map((i) => (
+          <path key={i} pathLength="1" d={`M${point(i, 56)} L50 50`} />
+        ))}
+      </g>
     </svg>
   );
 }
 
 function Spider() {
   return (
-    <svg aria-hidden="true" viewBox="-54 -46 108 92" className={styles.spider} fill="currentColor">
+    <svg aria-hidden="true" viewBox="-54 -46 108 92" className={styles.spider} fill="url(#spider-gold)">
+      <defs>
+        <linearGradient id="spider-gold" gradientUnits="userSpaceOnUse" x1="-15" y1="-40" x2="15" y2="40">
+          <stop stopColor="#ffb327" />
+          <stop offset=".38" stopColor="#fff3b5" />
+          <stop offset=".65" stopColor="#ffca43" />
+          <stop offset="1" stopColor="#f49416" />
+        </linearGradient>
+      </defs>
       {[1, -1].map((side) => (
         <g key={side} transform={`scale(${side} 1)`}>
           <path d="M6 -6 22 -18 30 -44 27 -15 9 -1Z M10 -1 35 -9 51 -28 38 -5 10 4Z
@@ -71,30 +93,28 @@ function nodePosition(index: number) {
   return point(slot % spokes, 15 + ((slot * 0.618034) % 1) * 27);
 }
 
-function InnovationNodes({ names }: { names: string[] }) {
+function InnovationNetwork({ names }: { names: string[] }) {
   return (
-    <>
-      <div aria-hidden="true" className={styles.nodes}>
-        {names.map((name, index) => {
-          const featured = index < highlights.length;
-          const [x, y] = nodePosition(index);
-          return (
-            <span
-              key={index}
-              className={featured ? styles.featured : styles.dot}
-              style={{
-                left: `${x}%`,
-                top: `${y}%`,
-                animationDelay: `${featured ? 580 + index * 85 : 340 + (index * 47) % 850}ms`,
-              }}
-            >
-              {featured && <span className={y < 50 ? styles.above : styles.below}>{name}</span>}
-            </span>
-          );
-        })}
-      </div>
-      <p role="status" className={styles.status}>Menghubungkan {names.length} inovasi</p>
-    </>
+    <div aria-hidden="true" className={styles.network}>
+      <Web />
+      {names.map((name, index) => {
+        const featured = index < highlights.length;
+        const [x, y] = nodePosition(index);
+        return (
+          <span
+            key={index}
+            className={featured ? styles.featured : styles.dot}
+            style={{
+              left: `${x}%`,
+              top: `${y}%`,
+              animationDelay: `${featured ? 420 + index * 75 : 240 + (index * 47) % 750}ms`,
+            }}
+          >
+            {featured && <span className={y < 50 ? styles.above : styles.below}>{name}</span>}
+          </span>
+        );
+      })}
+    </div>
   );
 }
 
@@ -128,13 +148,15 @@ export function InnovationIntro({ names }: { names: string[] }) {
   if (!visible) return null;
   return (
     <div ref={intro} className={`on-sea ${styles.intro}`}>
-      <Web />
-      <div className={styles.brand}>
+      <InnovationNetwork names={names} />
+      <div className={styles.emblem}>
         <Spider />
+      </div>
+      <div className={styles.brand}>
         <strong>SPIDER <span>GORUT</span></strong>
         <span>Jejaring Inovasi Daerah</span>
       </div>
-      <InnovationNodes names={names} />
+      <p role="status" className={styles.status}>Menghubungkan {names.length} inovasi</p>
       <div className={styles.top}>
         <div className="flex items-center gap-2.5">
           <Image src="/sites/gorut-spider/lambang.webp" alt="" width={255} height={320} unoptimized className="h-10 w-auto sm:h-12" />

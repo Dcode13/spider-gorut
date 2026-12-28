@@ -42,8 +42,19 @@ async function checkSite(width) {
   if (phone) await skip.tap();
   await skip.waitFor({ state: "hidden", timeout: 6000 });
   const nav = page.getByRole("navigation", { name: "Navigasi utama" });
+  const menu = page.getByRole("button", { name: "Buka menu" });
   const rows = page.locator("tbody tr");
+  if (phone) {
+    assert.equal(await nav.isVisible(), false);
+    await menu.tap();
+    assert.equal(await page.getByRole("button", { name: "Tutup menu" }).getAttribute("aria-expanded"), "true");
+  }
   assert.equal(await nav.getByRole("link", { name: "Login" }).getAttribute("href"), "/auth");
+  if (phone) {
+    await page.keyboard.press("Escape");
+    assert.equal(await menu.getAttribute("aria-expanded"), "false");
+    assert.ok(await menu.evaluate((button) => button === document.activeElement));
+  }
 
   // The relief draws, or its still picture takes over.
   await page.waitForFunction(() => {
@@ -54,7 +65,15 @@ async function checkSite(width) {
   for (const w of phone ? [320, 360, 640, 768, 390] : [1024, 1280, 1920, 1440]) {
     await page.setViewportSize({ width: w, height: page.viewportSize().height });
     await checkWidth(page);
-    assert.ok(await nav.isVisible());
+    assert.equal(await menu.isVisible(), w < 768);
+    assert.equal(await nav.isVisible(), w >= 768);
+    if (w < 768) {
+      await menu.tap();
+      await nav.waitFor();
+      await checkWidth(page);
+      await page.touchscreen.tap(10, 400);
+      await nav.waitFor({ state: "hidden" });
+    }
   }
 
   // The list opens short, and a search looks through all of it.
@@ -111,8 +130,10 @@ async function checkSite(width) {
   await page.waitForURL("**/ranking?q=*");
   await page.locator("tbody").getByRole("link", { name, exact: true }).waitFor();
 
+  if (phone) await menu.tap();
   await nav.getByRole("link", { name: "Insight" }).click();
   await page.waitForURL("**/insight");
+  assert.equal(await nav.isVisible(), !phone);
   const chart = page.getByRole("slider", { name: "Pilih inovasi pada grafik skor" });
   assert.equal(await chart.locator("[data-grow]").count(), total);
   const readout = page.locator("[data-readout]");
@@ -142,11 +163,14 @@ async function checkSite(width) {
 // Scripts off or motion reduced must not hide any content.
 async function checkStill() {
   for (const options of [{ javaScriptEnabled: false }, { reducedMotion: "reduce" }]) {
-    const page = await browser.newPage({ baseURL: origin, ...options });
+    const page = await browser.newPage({ baseURL: origin, viewport: { width: 360, height: 780 }, ...options });
     for (const path of ["/", "/insight"]) {
       await page.goto(path);
       assert.ok(await page.locator("h1").isVisible(), path);
       assert.equal(await page.getByRole("button", { name: "Lewati" }).isVisible(), false);
+      if (options.javaScriptEnabled === false) {
+        assert.ok(await page.getByRole("navigation", { name: "Navigasi utama" }).isVisible());
+      }
       if (options.reducedMotion) {
         assert.equal(await page.locator("[data-grow]").first().evaluate((el) => getComputedStyle(el).transform), "none");
       }
